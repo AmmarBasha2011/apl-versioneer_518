@@ -1,20 +1,20 @@
 {
-  "name": "versioneer_518",
-  "package": "versioneer-518",
-  "version": "1.0.0",
-  "title": "مكتبة versioneer_518 — مكتبة versioneer للغة APL للغة APL",
-  "description": "مكتبة versioneer للغة APL. كلمات عربية للغة APL تلف حزمة versioneer.",
-  "entry": "versioneer_518_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "versioneer-518"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "versioneer_518"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-versioneer_518"
+ "name": "versioneer_518",
+ "package": "versioneer-518",
+ "version": "1.0.0",
+ "title": "مكتبة versioneer_518 للغة APL",
+ "description": "مكتبة versioneer للغة APL. كلمات عربية للغة APL تلف حزمة versioneer.",
+ "entry": "versioneer_518_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "versioneer-518"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "versioneer_518"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-versioneer_518"
 }
